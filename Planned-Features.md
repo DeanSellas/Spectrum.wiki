@@ -1,13 +1,11 @@
 This is the complete working list of planned features and when I plan on implementing them.
 
 ## Planned Feature By Release
-### Alpha 0.2 - UNRELEASED
+### Alpha 0.5 - UNRELEASED
 * Bluetooth Functionality
 * Development Builds
+* New Method for Storing Settings
 
 ## All Planned Features
-* Bluetooth Functionality
-* Development Builds
 * Custom Code Functionality
 * Pixel By Pixel Color Selector
-* New Method for Storing Settings
