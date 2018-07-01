@@ -8,4 +8,5 @@ This is the complete working list of planned features and when I plan on impleme
 
 ## All Planned Features
 * Custom Code Functionality
-* Pixel By Pixel Color Selector
+* Pixel By Pixel Color Selector\
+* Themes
