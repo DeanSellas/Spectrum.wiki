@@ -5,8 +5,9 @@ This is the complete working list of planned features and when I plan on impleme
 * Bluetooth Functionality
 * Development Builds
 * New Method for Storing Settings
+* Secret Feature (will be announced closer to release)
 
 ## All Planned Features
-* Custom Code Functionality
-* Pixel By Pixel Color Selector\
+* Custom Animations
+* Pixel By Pixel Color Selector
 * Themes
