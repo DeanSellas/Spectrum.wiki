@@ -11,4 +11,4 @@ In order to use Spectrum you will need the following items
 
 ### Software
 * Spectrum Requires Windows 7 or higher
-* You will also need the Arduino IDE and all necessary drivers for your Arduino Board
+* Arduino IDE and all necessary drivers for your Arduino Board
